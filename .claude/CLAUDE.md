@@ -514,7 +514,7 @@ nobody browses. Don't run the skills over them. The rule below applies instead.
 
 ## Comments
 
-**Default to none. Two lines when you need one, and never more than two.**
+**None. A one-line trap note is the only exception.**
 
 This reverses what this file used to say. It claimed the comments here were load-bearing
 and long on purpose, and that was true of some of them and became an excuse for the rest.
@@ -539,7 +539,7 @@ Delete on sight:
   sensible. If it is the obvious thing, it needs no defence.
 - **Restated types.** `/** The user's name. */` above `name: string`.
 
-Keep, in two lines:
+Keep, in one line:
 
 - **A trap.** Something that looks wrong and is not, or looks fine and is not. `btoa` being
   unsafe above `0x7f` on Hermes is the example that keeps earning its place — it is why
@@ -550,7 +550,7 @@ Keep, in two lines:
 - **A decision that will otherwise be re-litigated.** Not the history of it — the
   conclusion, once, where the code is.
 
-When two lines genuinely will not carry it, the rest goes in the task, in
+When one line will not carry it, the rest goes in the task, in
 `packages/docs`, or into a check script that fails when the property stops holding.
 
 The test: **would somebody make a mistake without it?** Not "is this interesting", not

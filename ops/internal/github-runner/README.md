@@ -2,7 +2,8 @@
 
 Actions minutes on a private repo count against the org's quota, and public repos
 are free. So the private repos run their jobs here instead of on GitHub's machines:
-`rich-presence-scraper` (the daily detectable list) and `gryt-cloud` (Rust CI).
+`rich-presence-scraper` (the daily detectable list), `gryt-cloud` (Rust CI) and
+`client-rs` (build, tests and the comment check).
 
 Each runner is registered to one repo. A public repo can't send it a job, which
 matters, because on a public repo anyone's fork PR could run code on this box.
@@ -16,7 +17,7 @@ down, those jobs wait in the queue rather than failing.
 In a directory holding these four files, on the machine that runs it:
 
 ```bash
-SCRAPER_TOKEN=<token> CLOUD_TOKEN=<token> docker compose up -d --build
+SCRAPER_TOKEN=<token> CLOUD_TOKEN=<token> CLIENTRS_TOKEN=<token> docker compose up -d --build
 ```
 
 A token comes from the repo's Settings → Actions → Runners → New self-hosted

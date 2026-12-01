@@ -41,6 +41,16 @@ services:
     volumes:
       - clientrs-state:/state
 
+  clientrs2:
+    <<: *runner
+    container_name: gryt-runner-clientrs-2
+    environment:
+      RUNNER_REPO: Gryt-chat/client-rs
+      RUNNER_NAME: gryt-private-clientrs-2
+      RUNNER_TOKEN: ${CLIENTRS2_TOKEN:-}
+    volumes:
+      - clientrs2-state:/state
+
 volumes:
   scraper-state:
     name: gryt-runner-scraper-state
@@ -48,3 +58,5 @@ volumes:
     name: gryt-runner-cloud-state
   clientrs-state:
     name: gryt-runner-clientrs-state
+  clientrs2-state:
+    name: gryt-runner-clientrs-2-state

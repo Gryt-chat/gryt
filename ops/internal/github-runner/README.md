@@ -17,7 +17,7 @@ down, those jobs wait in the queue rather than failing.
 In a directory holding these four files, on the machine that runs it:
 
 ```bash
-SCRAPER_TOKEN=<token> CLOUD_TOKEN=<token> CLIENTRS_TOKEN=<token> docker compose up -d --build
+SCRAPER_TOKEN=<token> CLOUD_TOKEN=<token> CLIENTRS_TOKEN=<token> CLIENTRS2_TOKEN=<token> docker compose up -d --build
 ```
 
 A token comes from the repo's Settings → Actions → Runners → New self-hosted

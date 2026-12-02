@@ -21,6 +21,16 @@
       "port": 5173
     },
     {
+      "name": "site-film",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd .claude/worktrees/GRYT-2039-site && node node_modules/vite/bin/vite.js --host --port 5174 --strictPort"
+      ],
+      "port": 5174,
+      "autoPort": false
+    },
+    {
       "name": "docs",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
@@ -53,7 +63,7 @@
       "runtimeExecutable": "bash",
       "runtimeArgs": [
         "-lc",
-        "cd packages/server && env PORT=5001 SERVER_NAME=ws1 SERVER_INSTANCE_ID=ws1 DATA_DIR=./data/ws1 DISABLE_S3=true JWT_SECRET=dev-secret-do-not-use-in-production CORS_ORIGIN=http://127.0.0.1:15738,http://localhost:3666,http://127.0.0.1:3666 SFU_WS_HOST=ws://127.0.0.1:5005 STUN_SERVERS=stun:stun.l.google.com:19302 yarn dev"
+        "cd packages/server && env PORT=5001 SERVER_NAME=ws1 SERVER_INSTANCE_ID=ws1 DATA_DIR=./data/ws1 JWT_SECRET=dev-secret-do-not-use-in-production CORS_ORIGIN=http://127.0.0.1:15738,http://localhost:3666,http://127.0.0.1:3666 SFU_WS_HOST=ws://127.0.0.1:5005 STUN_SERVERS=stun:stun.l.google.com:19302 yarn dev"
       ],
       "port": 5001,
       "autoPort": false
@@ -67,6 +77,164 @@
       ],
       "port": 8081,
       "autoPort": false
+    },
+    {
+      "name": "motion",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd packages/client && node node_modules/vite/bin/vite.js --port 3777 --strictPort"
+      ],
+      "port": 3777
+    },
+    {
+      "name": "motion-film",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd packages/client && node node_modules/vite/bin/vite.js --config motion.vite.config.ts"
+      ],
+      "port": 3778,
+      "autoPort": false
+    },
+    {
+      "name": "site-preview",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd .claude/worktrees/site-preview && node node_modules/vite/bin/vite.js --host --port 5175 --strictPort"
+      ],
+      "port": 5175,
+      "autoPort": false
+    },
+    {
+      "name": "client-2064",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2064-client && node node_modules/vite/bin/vite.js --host --port 3670 --strictPort"
+      ],
+      "port": 3670,
+      "autoPort": false
+    },
+    {
+      "name": "site-features",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/site-features && node node_modules/vite/bin/vite.js --host --port 5177 --strictPort"
+      ],
+      "port": 5177,
+      "autoPort": false
+    },
+    {
+      "name": "mail-preview",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-sweet-ardinghelli-098169/bc3907d7-4c24-48ee-b645-3fd53f5d3f02/scratchpad && python3 -m http.server 5181 --bind 127.0.0.1"
+      ],
+      "port": 5181,
+      "autoPort": false
+    },
+    {
+      "name": "site-cloud",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/site-cloud-hero && node node_modules/vite/bin/vite.js --port 5176 --strictPort"
+      ],
+      "port": 5176,
+      "autoPort": false
+    },
+    {
+      "name": "phonefilm-sfu",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "export PATH=/usr/local/go/bin:/opt/homebrew/bin:$PATH; export STUN_SERVERS=stun:stun.l.google.com:19302; cd /Users/sivert/dev/gryt/.claude/worktrees/phonefilm-sfu && ./start.sh"
+      ],
+      "port": 5005,
+      "autoPort": false
+    },
+    {
+      "name": "phonefilm-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "export STUN_SERVERS=stun:stun.l.google.com:19302; cd /Users/sivert/dev/gryt/.claude/worktrees/phonefilm-server && SERVER_VERSION=1.12.8 PORT=5003 HOST=0.0.0.0 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-sweet-ardinghelli-098169/bc3907d7-4c24-48ee-b645-3fd53f5d3f02/scratchpad/phonefilm/srv JWT_SECRET=5570c02ca36a0194042f91b0f7882791ef6abe4263bd1e7287f8b2553fde7b56 SFU_WS_HOST=ws://127.0.0.1:9092 SFU_PUBLIC_HOST=ws://127.0.0.1:5005 node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5003,
+      "autoPort": false
+    },
+    {
+      "name": "phonefilm-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/phonefilm-client && node node_modules/vite/bin/vite.js --port 3666 --strictPort --host 127.0.0.1"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "teaser-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/sweet-ardinghelli-098169/teaser/motion/client && node node_modules/vite/bin/vite.js --port 3666 --strictPort --host 127.0.0.1"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "ui-docs-fix",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/sweet-ardinghelli-098169/.claude/worktrees/ui-docs-scroll/apps/docs && bunx vite dev --port 3011 --strictPort"
+      ],
+      "port": 3011,
+      "autoPort": false
+    },
+    {
+      "name": "teaser-cards",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/sweet-ardinghelli-098169/teaser/motion/client && MOTION_CLIPS_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-sweet-ardinghelli-098169/bc3907d7-4c24-48ee-b645-3fd53f5d3f02/scratchpad/teaser/clips-2k node node_modules/vite/bin/vite.js --config cards.vite.config.ts --port 3795 --strictPort --host 0.0.0.0"
+      ],
+      "port": 3795,
+      "autoPort": false,
+      "url": "http://localhost:3795"
+    },
+    {
+      "name": "client-2117",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/sweet-ardinghelli-098169/.claude/worktrees/GRYT-2117-client && node node_modules/vite/bin/vite.js --port 3672 --strictPort --host 127.0.0.1"
+      ],
+      "port": 3672,
+      "autoPort": false
+    },
+    {
+      "name": "ui-2121-docs",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd GRYT-2121-ui/apps/docs && bunx vite dev --port 3811 --strictPort"
+      ],
+      "port": 3811
+    },
+    {
+      "name": "ui-whole-top-docs",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd ui-whole-top/apps/docs && bunx vite dev --port 3812 --strictPort"
+      ],
+      "port": 3812
     }
   ]
 }

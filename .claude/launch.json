@@ -2,6 +2,16 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "client-welcome",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/client-welcome && node node_modules/vite/bin/vite.js --port 3677 --strictPort"
+      ],
+      "port": 3677,
+      "autoPort": false
+    },
+    {
       "name": "client",
       "runtimeExecutable": "bash",
       "runtimeArgs": [
@@ -53,7 +63,7 @@
       "runtimeExecutable": "bash",
       "runtimeArgs": [
         "-lc",
-        "cd packages/server && env PORT=5001 SERVER_NAME=ws1 SERVER_INSTANCE_ID=ws1 DATA_DIR=./data/ws1 DISABLE_S3=true JWT_SECRET=dev-secret-do-not-use-in-production CORS_ORIGIN=http://127.0.0.1:15738,http://localhost:3666,http://127.0.0.1:3666 SFU_WS_HOST=ws://127.0.0.1:5005 STUN_SERVERS=stun:stun.l.google.com:19302 yarn dev"
+        "cd packages/server && env PORT=5001 SERVER_NAME=ws1 SERVER_INSTANCE_ID=ws1 DATA_DIR=./data/ws1 DISABLE_S3=true JWT_SECRET=dev-secret-do-not-use-in-production CORS_ORIGIN=http://127.0.0.1:15738,http://localhost:3666,http://127.0.0.1:3666 SFU_WS_HOST=ws://127.0.0.1:9092 SFU_PUBLIC_HOST=ws://127.0.0.1:5005 STUN_SERVERS=stun:stun.l.google.com:19302 yarn dev"
       ],
       "port": 5001,
       "autoPort": false
@@ -66,6 +76,432 @@
         "cd packages/mobile && npx expo start --port 8081"
       ],
       "port": 8081,
+      "autoPort": false
+    },
+    {
+      "name": "client-main",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd .claude/worktrees/client-rml091 && npx vite --host --port 3666"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "client-menu",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd .claude/worktrees/client-menu && npx vite --host --port 3666"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "ui-docs-1968",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd .claude/worktrees/ui-card-media/apps/docs && bunx vite dev --port 3011 --strictPort"
+      ],
+      "port": 3011
+    },
+    {
+      "name": "site-join",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd .claude/worktrees/site-updates && npx vite --port 5180 --strictPort"
+      ],
+      "port": 5180
+    },
+    {
+      "name": "ui-docs-member",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/member-item-ui/apps/docs && bunx vite dev --port 3012 --strictPort"
+      ],
+      "port": 3012
+    },
+    {
+      "name": "ui-docs-channel",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/channel-item-ui/apps/docs && bunx vite dev --port 3013 --strictPort"
+      ],
+      "port": 3013
+    },
+    {
+      "name": "client-sound",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/client-embeds && npx vite --port 3666 --strictPort"
+      ],
+      "port": 3666
+    },
+    {
+      "name": "client-claim",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/client-claim && npx -y yarn@1.22.22 vite --port 3677 --strictPort"
+      ],
+      "port": 3677
+    },
+    {
+      "name": "client-support",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/client-support-pin && ln -sfn ../client-claim/node_modules node_modules && npx -y yarn@1.22.22 vite --port 3666 --strictPort"
+      ],
+      "port": 3666
+    },
+    {
+      "name": "client-oldkey",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/client-old-key-notice && ln -sfn ../client-claim/node_modules node_modules && npx -y yarn@1.22.22 vite --port 3679 --strictPort"
+      ],
+      "port": 3679
+    },
+    {
+      "name": "phone-test-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/server-step6-db && env PORT=5093 HOST=0.0.0.0 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/phone-srv JWT_SECRET=dev-secret-phone-test node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5093,
+      "autoPort": false
+    },
+    {
+      "name": "channel-delete-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/server-channel-delete && env PORT=5093 HOST=0.0.0.0 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/phone-srv JWT_SECRET=dev-secret-phone-test node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5093,
+      "autoPort": false
+    },
+    {
+      "name": "phone-metro",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/mobile-watch-book && npx expo start --port 8083 --clear"
+      ],
+      "port": 8083,
+      "autoPort": false
+    },
+    {
+      "name": "dm-mute-draft",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8791",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/dm-mute"
+      ],
+      "port": 8791,
+      "autoPort": false
+    },
+    {
+      "name": "dm-mute-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/step6-stack && ./node_modules/.bin/vite --host --port 3666 --strictPort"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "no-channels-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/client-no-channels && ./node_modules/.bin/vite --host --port 3666 --strictPort"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "bridge-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/server-discord-bridge && env PORT=5093 HOST=0.0.0.0 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/phone-srv JWT_SECRET=dev-secret-phone-test SFU_WS_HOST=ws://127.0.0.1:5005 SFU_PUBLIC_HOST=ws://127.0.0.1:5005 STUN_SERVERS=stun:stun.l.google.com:19302 node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5093,
+      "autoPort": false
+    },
+    {
+      "name": "discord-tab-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/client-discord-tab && ./node_modules/.bin/vite --host --port 3666 --strictPort"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "mobile-discord-badge",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/sivert/dev/gryt/packages/.claude/worktrees/mobile-discord-badge && npx expo start --port 8081 --dev-client"
+      ],
+      "port": 8081
+    },
+    {
+      "name": "sfu-virtual",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "export PATH=\"/usr/local/go/bin:$PATH\"; cd /Users/sivert/dev/gryt/packages/.claude/worktrees/sfu-virtual-track && env SFU_CONTROL_HOST=127.0.0.1 ICE_ADVERTISE_IP=127.0.0.1 AUDIO_UDP_PORT=10005 DEBUG=true go run ./cmd/sfu"
+      ],
+      "port": 5005,
+      "autoPort": false
+    },
+    {
+      "name": "owner-tour-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2164-server && PORT=5003 HOST=127.0.0.1 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/ownertour/srv JWT_SECRET=owner-tour-local-test-secret-0123456789 node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5003,
+      "autoPort": false
+    },
+    {
+      "name": "owner-tour-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2164-client && ./node_modules/.bin/vite --host --port 3666 --strictPort"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "owner-tour-metro",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2164-mobile && npx expo start --port 8081 --dev-client"
+      ],
+      "port": 8081
+    },
+    {
+      "name": "owner-tour-server2",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2164-server && PORT=5013 HOST=127.0.0.1 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/ownertour/srv2 JWT_SECRET=owner-tour-local-test-secret-0123456789 node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5013,
+      "autoPort": false
+    },
+    {
+      "name": "cloud-console",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd ~/dev/gryt-cloud/web && (node server/main.ts &) && npx -y yarn@1.22.22 dev --port 5180 --strictPort"
+      ],
+      "port": 5180
+    },
+    {
+      "name": "cloud-check-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2180-server-check && env PORT=5003 HOST=127.0.0.1 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/srv DISABLE_S3=true JWT_SECRET=dev-check CORS_ORIGIN=http://localhost:3670,http://127.0.0.1:3670,http://localhost:3671,http://127.0.0.1:3671 GRYT_PLAN_STORAGE_BYTES=1 npx -y yarn@1.22.22 dev"
+      ],
+      "port": 5003
+    },
+    {
+      "name": "cloud-check-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2180-client-check && npx vite --host 127.0.0.1 --port 3670 --strictPort"
+      ],
+      "port": 3670
+    },
+    {
+      "name": "gone-check-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "PORT=5003 node /private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/gone-server.mjs /private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/gone.flag"
+      ],
+      "port": 5003
+    },
+    {
+      "name": "gone-check-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2191-client && npx vite --host 127.0.0.1 --port 3671 --strictPort"
+      ],
+      "port": 3671
+    },
+    {
+      "name": "login-theme-redesign",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/GRYT-2182-stack/login-theme && npx vite --port 5192 --strictPort"
+      ],
+      "port": 5192
+    },
+    {
+      "name": "cloud-console-api",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt-cloud-wt-beta/web && node --env-file=.env server/main.ts"
+      ],
+      "port": 8787,
+      "autoPort": false
+    },
+    {
+      "name": "cloud-beta-console",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt-cloud-wt-beta/web && npx -y yarn@1.22.22 dev --port 5180 --strictPort"
+      ],
+      "port": 5180,
+      "autoPort": false
+    },
+    {
+      "name": "cloud-pixel",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "node /private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/pixel/mock.mjs & cd /Users/sivert/dev/gryt-cloud-wt-beta/web && exec node_modules/.bin/vite --config vite.pixel.config.mjs"
+      ],
+      "port": 5190,
+      "autoPort": false
+    },
+    {
+      "name": "client-pixel",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/pixel-client && exec node_modules/.bin/vite --config vite.pixel.config.mts"
+      ],
+      "port": 5191,
+      "autoPort": false
+    },
+    {
+      "name": "pixel-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/pixel-server && PORT=5004 CORS_ORIGIN=http://127.0.0.1:3667 HOST=127.0.0.1 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/pixel/srv DISABLE_S3=true exec node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5004,
+      "autoPort": false
+    },
+    {
+      "name": "pixel-app",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/pixel-client && exec node_modules/.bin/vite --port 3667 --strictPort --host 127.0.0.1"
+      ],
+      "port": 3667,
+      "autoPort": false
+    },
+    {
+      "name": "admin-preview",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "ssh -f -N -L 18787:127.0.0.1:8787 vps 2>/dev/null; export ADMIN_TOKEN=$(ssh vps 'grep ^GRYT_ADMIN_TOKEN= ~/gryt-cloud/console.env | cut -d= -f2-'); cd /Users/sivert/dev/gryt-cloud-wt-admin/web && exec npx vite --config vite.admin-preview.config.mjs"
+      ],
+      "port": 5192
+    },
+    {
+      "name": "console-preview",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/sivert/dev/gryt-cloud-wt-admin/web && exec npx vite --config vite.pixel.config.mjs"
+      ],
+      "port": 5193
+    },
+    {
+      "name": "client-addsrv",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd .wt/client-addsrv && npx vite --host --port 3667"
+      ],
+      "port": 3667,
+      "autoPort": false
+    },
+    {
+      "name": "poster-server",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/server-poster && mkdir -p /private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/poster-srv && PORT=5003 HOST=127.0.0.1 GRYT_IDENTITY_TIERS=local,account DATA_DIR=/private/tmp/claude-501/-Users-sivert-dev-gryt--claude-worktrees-inspiring-bohr-a6f316/fde69fd9-b570-4bc1-93cf-efed8652059e/scratchpad/poster-srv DISABLE_S3=true node -r ts-node/register src/index.ts --dev"
+      ],
+      "port": 5003,
+      "autoPort": false
+    },
+    {
+      "name": "poster-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/client-settings-lazy && ln -sfn /Users/sivert/dev/gryt/.claude/worktrees/client-welcome/node_modules node_modules && node node_modules/vite/bin/vite.js --port 3666 --strictPort"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "audio-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/inspiring-bohr-a6f316/.wt/client-editchan && node node_modules/vite/bin/vite.js --port 3666 --strictPort"
+      ],
+      "port": 3666,
+      "autoPort": false
+    },
+    {
+      "name": "site-diagram",
+      "runtimeExecutable": "/bin/sh",
+      "runtimeArgs": [
+        "-c",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/inspiring-bohr-a6f316/.wt/site-diagram && node_modules/.bin/vite --port 5197 --strictPort"
+      ],
+      "port": 5197
+    },
+    {
+      "name": "mention-client",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": [
+        "-lc",
+        "cd /Users/sivert/dev/gryt/.claude/worktrees/inspiring-bohr-a6f316/.wt/client-pin && node node_modules/vite/bin/vite.js --port 3666 --strictPort"
+      ],
+      "port": 3666,
       "autoPort": false
     }
   ]

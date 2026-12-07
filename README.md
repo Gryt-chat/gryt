@@ -189,4 +189,4 @@ Gryt wouldn't exist without these projects and resources. I'm forever grateful t
 
 This project is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
 
-For commercial licensing inquiries, contact [sivert@gryt.chat](mailto:sivert@gryt.chat).
+Commercial use is fine under it. There's no licence that lets a version be closed. See [Licensing](https://docs.gryt.chat/docs/about/licensing).

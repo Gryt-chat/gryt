@@ -403,6 +403,13 @@ taking them out is GRYT-2215, so don't add new ones.
 **A button that costs money says how much.** `Upgrade to Community · €12.60 today`, `Pay
 €48 by card`. What it charges now, or the plan's price when that isn't known yet.
 
+**Anything another user can put in front of you loads through your own server.** A picture,
+emoji, avatar or icon picked by another member, another server or a bridged service is
+fetched by the server the reader is on and served from there, so nobody else learns the
+reader's IP or when they looked. Link-preview pictures (`previewImages.ts` in the server) and
+other servers' emoji (`/api/emojis/external`) work this way. The places that don't yet are
+GRYT-2717 to GRYT-2720. Decided 2026-12-14.
+
 ## Style
 
 Match the surrounding code, with one exception: comment density. Most of what is in the

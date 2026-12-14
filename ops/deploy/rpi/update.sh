@@ -19,6 +19,7 @@ BUILD_TIMEOUT=40m
 
 # BuildKit on Unraid, over mTLS. If it doesn't answer within the check, the build runs here.
 REMOTE_BUILDER=gryt-unraid
+SPONSORS_TOKEN="${GRYT_SPONSORS_TOKEN_FILE:-$HOME/.config/gryt/github_sponsors_token}"
 REMOTE_CHECK_TIMEOUT=20s
 
 # Counted from when the new container is up. Creating it can take minutes on the Pi, and the
@@ -678,11 +679,16 @@ build_service() {
     if remote_builder_up; then
         echo "[$(date -Is)] [$service] building on $REMOTE_BUILDER"
 
+        # The site lists public GitHub sponsors only when this token file exists.
+        local secret=()
+        [[ "$service" == site && -r "$SPONSORS_TOKEN" ]] && secret=(--secret "id=github_sponsors_token,src=$SPONSORS_TOKEN")
+
         # Not `docker compose build`: compose asks for `network: host`, and the remote
         # daemon refuses that entitlement.
         status_code=0
         timeout "$BUILD_TIMEOUT" docker buildx build \
             --builder "$REMOTE_BUILDER" \
+            "${secret[@]}" \
             --platform linux/arm64 \
             --progress plain \
             --load \

@@ -1,25 +1,25 @@
 {
   "product": "gryt",
-  "version": "1.16.9",
-  "baseVersion": "1.16.9",
-  "channel": "latest",
-  "monorepoCommit": "1b5fbd3cbb5ddf57ac017d2d3115f29e91b951b5",
-  "createdAt": "2026-12-15T21:13:45.303Z",
+  "version": "1.16.10-beta.1",
+  "baseVersion": "1.16.10",
+  "channel": "beta",
+  "monorepoCommit": "d540c3871ec8e8847156a558be8905904fef9f8f",
+  "createdAt": "2026-12-22T09:27:50.774Z",
   "components": {
     "client": {
       "repo": "Gryt-chat/client",
       "path": "packages/client",
-      "commit": "7586c3dd9768eb3ef0ad910d5dd4de972604c200"
+      "commit": "cdb2948c377aefa98313f5ea3ea9640bdcb7bbd1"
     },
     "server": {
       "repo": "Gryt-chat/server",
       "path": "packages/server",
-      "commit": "9f90f5bc5439b460053345eb3e5346d2f1c4c6a3"
+      "commit": "df78c182d36eeae5e1594ba4e79c65cbae09fe8b"
     },
     "sfu": {
       "repo": "Gryt-chat/sfu",
       "path": "packages/sfu",
-      "commit": "3d762f3acd4ff1d0c16c797eb5414418ea5703e4"
+      "commit": "0cd5497eeff6daa93af1effc4e575a99aa9e44f4"
     },
     "imageWorker": {
       "repo": "Gryt-chat/image-worker",

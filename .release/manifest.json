@@ -1,15 +1,15 @@
 {
   "product": "gryt",
-  "version": "1.16.11",
-  "baseVersion": "1.16.11",
+  "version": "1.16.12",
+  "baseVersion": "1.16.12",
   "channel": "latest",
-  "monorepoCommit": "aaf72f6d85215640b02a30a09fb0092a11ff379d",
-  "createdAt": "2026-12-23T14:50:03.328Z",
+  "monorepoCommit": "b9dd5096a65cd28ac52bca8446ef2ce7b949785a",
+  "createdAt": "2026-12-24T00:34:08.244Z",
   "components": {
     "client": {
       "repo": "Gryt-chat/client",
       "path": "packages/client",
-      "commit": "c544ef53b682c7effa1ed9b90cff686dac9cbfbd"
+      "commit": "74aa1010897ae253977df65544b7cd7c4919ded3"
     },
     "server": {
       "repo": "Gryt-chat/server",

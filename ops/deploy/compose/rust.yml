@@ -1,0 +1,38 @@
+## The Rust server, SFU and media worker, merged on top of prod.yml. Same ports, same volume.
+##   docker compose -f docker-compose.yml -f rust.yml up -d
+## Leave this file out to go back. Guide: https://docs.gryt.chat/docs/host/move-to-rust
+
+services:
+  sfu:
+    image: ghcr.io/gryt-chat/sfu-rs:${SFU_RS_VERSION:-latest}
+    environment:
+      # Voice and video use the UDP port WebRTC had, so nothing new to open.
+      AUDIO_UDP_PORT: ${ICE_UDP_MUX_PORT:-3478}
+      VIDEO_TRANSPORT: "true"
+      ICE_ADVERTISE_IP: ${ICE_ADVERTISE_IP:?The Rust SFU has no STUN. Set ICE_ADVERTISE_IP in .env to the address people reach this machine on}
+    healthcheck: !override
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:5005/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+  server:
+    image: ghcr.io/gryt-chat/server-rs:${SERVER_RS_VERSION:-latest}
+    # Waits for storage-migrate's marker, as in prod.yml.
+    command: ["sh", "-c", "m=/data/gryt/.migrated-from-minio; test -f $$m || echo 'Waiting for storage-migrate to move uploads off MinIO. Start the whole stack.'; until test -f $$m; do sleep 5; done; exec gryt-server"]
+    healthcheck: !override
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:$${PORT}/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+  image-worker:
+    image: ghcr.io/gryt-chat/image-worker-rs:${IMAGE_WORKER_RS_VERSION:-latest}
+    healthcheck: !override
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s

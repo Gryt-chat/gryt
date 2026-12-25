@@ -1,5 +1,4 @@
-## The Rust server, SFU and media worker, merged on top of prod.yml. Same ports, same volume.
-##   docker compose -f docker-compose.yml -f rust.yml up -d
+## The Rust server, SFU and media worker: docker compose -f docker-compose.yml -f rust.yml up -d
 ## Leave this file out to go back. Guide: https://docs.gryt.chat/docs/host/move-to-rust
 
 services:

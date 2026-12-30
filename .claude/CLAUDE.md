@@ -154,9 +154,12 @@ Use `gh stack` (the github/gh-stack extension). Each layer is its own PR, and
   with `gh pr merge`.
 
 Don't build a stack by hand by pointing a PR's base at another PR's branch. Auto-delete of
-head branches is off in every Gryt-chat repo, so GitHub never retargets the child. It
-merges into its parent's branch, shows as merged, and never reaches main. That happened to
-server #5 and #6 on 2026-08-05.
+head branches is on in every Gryt-chat repo since 2026-12-30, so GitHub now moves a child
+PR to main once its parent merges. Before that it was off, and server #5 and #6 merged into
+their parent's branch on 2026-08-05 and never reached main. A new repo starts with it off:
+turn on "Automatically delete head branches" when you create one.
+
+A hand-built stack still lands one layer at a time. `gh stack merge` lands all of it or none.
 
 ## Task tracking
 

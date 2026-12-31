@@ -1,11 +1,11 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Gryt-chat/client/main/public/logo.svg" width="80" alt="Gryt logo" />
   <h1>Gryt</h1>
-  <p><strong>Open-source WebRTC voice, video and text chat</strong></p>
+  <p><strong>Source-available WebRTC voice, video and text chat</strong></p>
   <p>
     <a href="https://github.com/Gryt-chat/gryt/releases/latest"><img src="https://img.shields.io/github/v/release/Gryt-chat/gryt?style=flat-square&label=release&color=968FF8&cacheSeconds=3600" alt="GitHub Release" /></a>
     <a href="https://github.com/Gryt-chat/gryt/stargazers"><img src="https://img.shields.io/github/stars/Gryt-chat/gryt?style=flat-square&color=968FF8" alt="GitHub Stars" /></a>
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-968FF8?style=flat-square" alt="License: AGPL-3.0" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-968FF8?style=flat-square" alt="License: PolyForm Noncommercial 1.0.0" /></a>
     <a href="https://docs.gryt.chat"><img src="https://img.shields.io/badge/docs-docs.gryt.chat-968FF8?style=flat-square" alt="Docs" /></a>
   </p>
   <p>
@@ -187,6 +187,6 @@ Gryt wouldn't exist without these projects and resources. I'm forever grateful t
 
 ## License
 
-This project is licensed under the [GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE).
+This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
 
-Commercial use is fine under it. There's no licence that lets a version be closed. See [Licensing](https://docs.gryt.chat/docs/about/licensing).
+It's free for personal and other noncommercial use. Making money with it needs a commercial licence. See [Licensing](https://docs.gryt.chat/docs/about/licensing).

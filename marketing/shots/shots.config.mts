@@ -153,7 +153,7 @@ export const sets: ShotSet[] = [
         x: 0.07, y: 0.05,
         eyebrow: "Gryt",
         text: "Chat and voice, on a server you run",
-        sub: "Open source. One person builds it.",
+        sub: "Source available. One person builds it.",
         maxWidth: 0.86,
       },
       {

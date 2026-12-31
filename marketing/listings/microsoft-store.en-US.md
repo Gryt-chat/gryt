@@ -14,7 +14,7 @@ Voice goes over WebRTC through an SFU, so one server relays the audio and a call
 
 Messages are encrypted and the keys are yours. Your identity is a keypair the app makes and keeps on your device, not an account somebody else can lock you out of.
 
-The whole thing is open source under the AGPL: the desktop client, the server, the media server and the docs.
+All of it is source available under PolyForm Noncommercial: the desktop client, the server, the media server and the docs. It's free unless you're making money with it.
 
 Features
 - Text channels, roles and permissions that stay put
@@ -33,7 +33,7 @@ Getting a server
 The docs at docs.gryt.chat walk through running one. There's a Docker image, and a CLI if you'd rather not write compose files.
 
 ## Search terms
-voice chat, self-hosted, open source, webrtc, video call, screen share, community, gryt
+voice chat, self-hosted, source available, webrtc, video call, screen share, community, gryt
 
 ## Screenshots
 `../shots/captures/desktop/`. Five, at 2400x1350.

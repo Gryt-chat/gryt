@@ -8,7 +8,7 @@ PublisherUrl: https://gryt.chat/
 PublisherSupportUrl: https://github.com/Gryt-chat/gryt/issues
 PackageName: Gryt Chat
 PackageUrl: https://gryt.chat/
-License: AGPL-3.0-or-later
+License: PolyForm Noncommercial 1.0.0
 LicenseUrl: https://github.com/Gryt-chat/gryt/blob/main/LICENSE
 Copyright: Copyright (c) Gryt
 ShortDescription: Voice and text chat you host yourself
@@ -29,15 +29,16 @@ Description: |-
   app makes and keeps on your device, not an account somebody else can lock you
   out of.
 
-  The whole thing is open source under the AGPL: the desktop client, the server,
-  the media server and the docs.
+  All of it is source available under PolyForm Noncommercial: the desktop
+  client, the server, the media server and the docs. It's free unless you're
+  making money with it.
 Moniker: gryt
 Tags:
   - chat
   - voice
   - voip
   - self-hosted
-  - open-source
+  - source-available
   - webrtc
   - screen-sharing
 ReleaseNotesUrl: https://github.com/Gryt-chat/gryt/releases/tag/v0.0.0

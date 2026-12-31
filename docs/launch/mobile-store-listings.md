@@ -17,7 +17,7 @@ desktop. Nothing here claims a feature it doesn't have.
 | Field | Value |
 |---|---|
 | App name (≤30) | `Gryt: Voice & Text Chat` (23 chars) |
-| Short description (≤80) | `Voice and text chat you host yourself. Open source, no ads, no tracking.` (72 chars) |
+| Short description (≤80) | `Voice and text chat you host yourself. Source available, no ads, no tracking.` (77 chars) |
 | Category | Communication |
 | Tags | Play's tag list is fixed and changes over time — pick the closest matches in Console at submission. Closest today: Chat, Video Calling, Communication. **check this** |
 | Developer contact email | hello@gryt.chat |
@@ -29,7 +29,7 @@ desktop. Nothing here claims a feature it doesn't have.
 ```
 Gryt is voice and text chat you can run yourself. Join a server a friend runs, run your own, or use the one we run at community.gryt.chat. Your call.
 
-Every server stands on its own. There's no single Gryt network watching who talks to whom across servers, no feed deciding what you see, and no ads. The code is open source under AGPL-3.0, so you can read what it actually does before you trust it with anything.
+Every server stands on its own. There's no single Gryt network watching who talks to whom across servers, no feed deciding what you see, and no ads. The code is public under PolyForm Noncommercial, so you can read what it actually does before you trust it with anything.
 
 What the phone app does today:
 - Text channels, with custom emoji and reactions
@@ -51,7 +51,7 @@ Privacy policy: gryt.chat/privacy
 Backing for the claims in that description: text/voice/video/screen share/DMs
 from `packages/mobile/app/(tabs)/(server)/`, `src/voice/*`,
 `src/identity/dmKeys.*` and the crypto section below; no ads/no analytics from
-`package.json` (no ad SDK, no analytics SDK, confirmed below); AGPL-3.0 from
+`package.json` (no ad SDK, no analytics SDK, confirmed below); PolyForm Noncommercial from
 `packages/mobile/package.json` license field matching
 `packages/site/src/pages/TermsOfUse.tsx` ("Content and intellectual
 property"); account-optional from `TermsOfUse.tsx` ("You do not need an
@@ -157,7 +157,7 @@ by mistake.
 | Name | Gryt |
 | Subtitle (≤30) | `Chat and voice you host` (23 chars) |
 | Promotional text (≤170) | `Gryt is a voice and text chat app you or a friend can host. No ads, no tracking, and messages between two people are end-to-end encrypted.` (138 chars) |
-| Keywords (≤100) | `voice chat,group chat,self-hosted,open source,encrypted,voip,community,server,privacy,chat` (90 chars) |
+| Keywords (≤100) | `voice chat,group chat,self-hosted,source available,encrypted,voip,community,server,privacy,chat` (95 chars) |
 | Support URL | https://gryt.chat |
 | Marketing URL | https://gryt.chat |
 | Category | Social Networking |
@@ -223,7 +223,7 @@ See `packages/crypto/README.md`.
 
 The reason this might still be fine: every one of those is a standard,
 published algorithm (nothing proprietary or custom), and the code
-implementing them is open source under AGPL-3.0, publicly available on
+implementing them is public under PolyForm Noncommercial, available on
 GitHub with no access restriction. That combination is the usual basis
 consumer apps use to self-classify as exempt under the U.S. Export
 Administration Regulations' "mass market" encryption exemption (Category 5,

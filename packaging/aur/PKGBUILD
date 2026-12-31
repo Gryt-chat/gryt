@@ -8,7 +8,7 @@ pkgrel=1
 pkgdesc='Gryt Chat — real-time voice chat desktop client'
 arch=('x86_64')
 url='https://gryt.chat'
-license=('AGPL-3.0-or-later')
+license=('PolyForm-Noncommercial-1.0.0')
 depends=('alsa-lib' 'gtk3' 'libnotify' 'libxss' 'libxtst' 'nss' 'xdg-utils')
 optdepends=(
   'libappindicator-gtk3: tray icon support'
